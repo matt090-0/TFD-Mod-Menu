@@ -4,6 +4,8 @@ An unofficial Windows menu for **TFD Offline 0.7.3**. Edit your local solo save,
 
 **[Download the public v7.1.0 ZIP](https://github.com/matt090-0/TFD-Mod-Menu/releases/download/v7.1.0/TFD-Mod-Menu-Public-7.1.0.zip)** · [All releases](https://github.com/matt090-0/TFD-Mod-Menu/releases)
 
+**[Join the TFD Mod Menu Discord](https://discord.gg/4FbtSqK6Hh)** for installation help, build ideas, bug reports and release news.
+
 Choose `TFD-Mod-Menu-Public-7.1.0.zip` under **Assets**. GitHub’s automatic source archives contain the repository documentation. The player ZIP includes the menu, its helpers and an illustrated setup guide.
 
 ## What you can do
