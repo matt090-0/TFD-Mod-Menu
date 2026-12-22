@@ -1,35 +1,50 @@
 # TFD Mod Menu
 
-An unofficial Windows menu for **TFD Offline 0.7.3**. Edit your local solo save, try new builds on cloned gear, and restore a backup if you want to roll back a change. Keep this tool out of online and multiplayer sessions.
+An unofficial Windows menu for **TFD Offline solo play**. Build a loadout, try it in the Colossus Gauntlet and restore your solo profile from a backup. Keep the menu out of official online and multiplayer sessions.
 
-**[Download the public v7.1.0 ZIP](https://github.com/matt090-0/TFD-Mod-Menu/releases/download/v7.1.0/TFD-Mod-Menu-Public-7.1.0.zip)** · [All releases](https://github.com/matt090-0/TFD-Mod-Menu/releases)
+**[Download the latest release](https://github.com/matt090-0/TFD-Mod-Menu/releases/latest)** · [All releases](https://github.com/matt090-0/TFD-Mod-Menu/releases)
+
+Under **Assets**, choose the ZIP whose name starts with `TFD-Mod-Menu-Public-`. GitHub’s **Source code** archives contain only the repository documentation.
 
 **[Join the TFD Mod Menu Discord](https://discord.gg/4FbtSqK6Hh)** for installation help, build ideas, bug reports and release news.
 
-Choose `TFD-Mod-Menu-Public-7.1.0.zip` under **Assets**. GitHub’s automatic source archives contain the repository documentation. The player ZIP includes the menu, its helpers and an illustrated setup guide.
+## What’s new in v8.0.6
+
+- **Colossus Gauntlet** — Take on 33 solo Intercepts against 21 Colossi across 14 arenas. Track your best times, collect loot between fights and resume from a checkpoint. In Albion, select **F8 → Gauntlet → Start & open portal**, then choose **Laboratory** in game.
+- **Live cosmetics** — Browse 3,265 customizations, including 150 emotes and past Battle Pass items. In **F8 → Items → Cosmetics**, filter by wearer or pass, then select **Give live**. Review one item or every missing match across all pages before choosing **Back up and give**. Equip items in game. Pass progress stays unchanged.
+- **Redesigned F8 overlay** — Switch between Wallet, Progress, Weapons, Items, Tools and Gauntlet. The Full edition includes the Ion logo, 37 Descendant portraits and artwork for gear, modules, supplies and cosmetics. Use **Scale** to resize the menu or **Ctrl + 0** to reset it.
 
 ## What you can do
 
-- **Gear Forge** — Create, clone or edit weapons, reactors and external components. Adjust Transcendent effects individually or link them back to their point groups.
-- **Limit Break** — Preview boosted rolls, change values by hand or adjust only the cores on supported gear. The game may cap custom values.
-- **Modules** — Edit Trigger and Ancestor rolls, search red skill modules by Descendant, and adjust fixed-effect cards by rank. Editing a stack affects every copy in it.
-- **Builds and progression** — Browse 111 credited build options across 37 Descendant forms, manage presets, and edit XP, materials and currencies.
+| Tool | Features |
+| --- | --- |
+| **Meta builds** | Compare 111 credited builds across 37 Descendant forms. Choose **Creator rolls** or **Max red** where available, review gear and Arche paths, then equip. The menu checks that the preset can switch and marks its gear as favorites. |
+| **Gear Forge** | Create, clone or edit weapons, reactors and external components. Adjust Transcendent effects, tune cores and save or import gear plans. Use **Clone** to keep your original. |
+| **Reactors + parts** | Choose **Missions** or **Colossus** for your Descendant. Preview a level 100 Ultimate reactor at +5 and four matching components with eight Grade X cores before adding them to your bag. |
+| **Limit Break** | Preview boosts from 2× to 100× on supported stats and cores, or enter individual values. The game can cap or ignore unusual rolls. |
+| **Modules and sockets** | Edit red Ancestor rolls live, adjust Trigger effects and rank up skill modules. Turn on **Keep level** before using a catalyst to retain Descendant level or weapon proficiency when changing a socket. |
+| **Wallet and XP** | Add any of the seven currencies, bank Mastery XP through MR 40, level the active Descendant and raise equipped weapon proficiency. Complete Mastery promotions at Prime Hands in Albion. |
+| **Items and Spawner** | Give all nine EX-P bottles, Fellow supplies, catalysts and Transcendent Trait Element. Add a quantity to each material or top up to a target. Set a minimum rarity for eligible new drops and spawned gear. |
+| **Research, storage and seasons** | Finish active research timers, auto-expand inventory space and add Inversion or Battle Pass XP. Collect rewards in game. |
+| **Save editor** | With the game closed, unlock missing Descendants, fill collection gaps, open map areas, edit Arche boards, adjust reward multipliers and manage backups. |
 
-## Before you start
+The build library was reviewed on 20 December 2026. Open **Creator & guide** to see the original sources and offline adaptations. Combat launch tests are experimental. Universal infinite ammo, invulnerability and unlimited abilities remain unconfirmed.
 
-Use **Windows x64**, **.NET Framework 4.8**, and a working TFD Offline 0.7.3 solo profile for Steam build **27471502**, revision **786341**. The game and offline server are separate downloads. The public menu is unsigned and has no update checker.
+## Install or upgrade
 
-## Installation
+**v8.0.6 Full edition** requires Windows x64, .NET Framework 4.8 and a working default solo profile in **TFD Offline 0.7.3** with Steam build **27471502** (revision **786341**). Install the game and TFD Offline separately. The menu uses the Python runtime bundled with TFD Offline.
 
-1. Close the game, launcher and other menu windows. Right-click the player ZIP and choose **Extract All**. Use a fresh folder outside the game and server. Leave all 14 Python files beside `TFD Mod Menu.exe`.
-2. Open `TFD Mod Menu.exe` and check the detected folder. If needed, click **Browse** and select the TFD Offline folder containing `app`, `backend` and `runtime`. Wait for **Solo save ready**.
-3. Select **Save editor → Backups → Back up now → Create backup**. Verify the new entry before editing.
-4. Choose **Return to menu → Play with mods**. Enter your solo world and press **F8** to open the menu.
+1. Close the game, launcher and older menus. Use **Extract All** to unpack the entire player ZIP into a fresh folder outside the game and server. Keep all 16 Python files beside `TFD Mod Menu.exe`.
+2. Open `TFD Mod Menu.exe`. The app is unsigned. Keep Windows protection enabled and stop if it flags the file.
+3. Check the detected path. If needed, choose **Browse** and select the TFD Offline folder containing `app`, `backend` and `runtime`. Wait for **Solo save ready**.
+4. Select **Save editor → Backups → Back up now → Create backup**. Verify that the new entry appears before editing.
+5. Choose **Return to menu → Play with mods**. Enter your solo world and press **F8**. Look for **In solo world**. Press **Esc** to hide the menu.
 
-> **Use F8 on its own.** Ctrl + F8 immediately adds all seven currencies.
+> [!WARNING]
+> Press **F8** on its own to open the menu. **Ctrl + F8** immediately adds all seven currencies.
 
-For step-by-step help, open `START HERE.txt` or `Guide/Quick Start.pdf` in the extracted folder. For build sources, see `Guide/Build Credits.txt`.
+## Recovery and help
 
-## Recovery
+Close the game and open **Save editor → Backups** to restore a snapshot. Restoring rolls back the **entire solo profile**, including any progress since that backup. Gauntlet checkpoints are stored separately.
 
-Close the game, open **Save editor → Backups**, and review the selected backup. Restoring it rolls back the whole solo profile to that point.
+Open **Guide** in the menu or read `START HERE.txt` and `Guide/Quick Start.pdf` in the ZIP. See `Guide/Build Credits.txt` for the original build authors and links. The public edition has no update checker. Use the latest release link above to check for updates.
