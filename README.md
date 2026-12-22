@@ -1,6 +1,6 @@
 # TFD Mod Menu
 
-An unofficial Windows menu for **TFD Offline solo play**. Build a loadout, try it in the Colossus Gauntlet and restore your solo profile from a backup. Keep the menu out of official online and multiplayer sessions.
+An unofficial Windows menu for **TFD Offline solo play**. Try a creator build, tune your gear and customize your Descendant from the F8 overlay. Back up your solo profile before editing. Keep the menu out of official online and multiplayer sessions.
 
 **[Download the latest release](https://github.com/matt090-0/TFD-Mod-Menu/releases/latest)** · [All releases](https://github.com/matt090-0/TFD-Mod-Menu/releases)
 
@@ -8,17 +8,16 @@ Under **Assets**, choose the ZIP whose name starts with `TFD-Mod-Menu-Public-`. 
 
 **[Join the TFD Mod Menu Discord](https://discord.gg/4FbtSqK6Hh)** for installation help, build ideas, bug reports and release news.
 
-## What’s new in v8.0.6
+## Inside v8.0.7
 
-- **Colossus Gauntlet** — Take on 33 solo Intercepts against 21 Colossi across 14 arenas. Track your best times, collect loot between fights and resume from a checkpoint. In Albion, select **F8 → Gauntlet → Start & open portal**, then choose **Laboratory** in game.
 - **Live cosmetics** — Browse 3,265 customizations, including 150 emotes and past Battle Pass items. In **F8 → Items → Cosmetics**, filter by wearer or pass, then select **Give live**. Review one item or every missing match across all pages before choosing **Back up and give**. Equip items in game. Pass progress stays unchanged.
-- **Redesigned F8 overlay** — Switch between Wallet, Progress, Weapons, Items, Tools and Gauntlet. The Full edition includes the Ion logo, 37 Descendant portraits and artwork for gear, modules, supplies and cosmetics. Use **Scale** to resize the menu or **Ctrl + 0** to reset it.
+- **Five-tab F8 overlay** — Click Wallet, Progress, Weapons, Items or Tools. Press **Q** or **E** to cycle through the tabs. The Full edition includes the Ion logo, 37 Descendant portraits and artwork for gear, modules, supplies and cosmetics. Use **Scale** to resize the menu or **Ctrl + 0** to reset it.
 
 ## What you can do
 
 | Tool | Features |
 | --- | --- |
-| **Meta builds** | Compare 111 credited builds across 37 Descendant forms. Choose **Creator rolls** or **Max red** where available, review gear and Arche paths, then equip. The menu checks that the preset can switch and marks its gear as favorites. |
+| **Meta builds** | Compare 111 credited builds across 37 Descendant forms. Choose **Creator rolls** or **Max red** where available, review gear and Arche paths, then equip. The menu tests preset switching and marks the preset’s gear as favorites. |
 | **Gear Forge** | Create, clone or edit weapons, reactors and external components. Adjust Transcendent effects, tune cores and save or import gear plans. Use **Clone** to keep your original. |
 | **Reactors + parts** | Choose **Missions** or **Colossus** for your Descendant. Preview a level 100 Ultimate reactor at +5 and four matching components with eight Grade X cores before adding them to your bag. |
 | **Limit Break** | Preview boosts from 2× to 100× on supported stats and cores, or enter individual values. The game can cap or ignore unusual rolls. |
@@ -32,9 +31,9 @@ The build library was reviewed on 20 December 2026. Open **Creator & guide** to 
 
 ## Install or upgrade
 
-**v8.0.6 Full edition** requires Windows x64, .NET Framework 4.8 and a working default solo profile in **TFD Offline 0.7.3** with Steam build **27471502** (revision **786341**). Install the game and TFD Offline separately. The menu uses the Python runtime bundled with TFD Offline.
+**v8.0.7 Full edition** requires Windows x64, .NET Framework 4.8 and a working default solo profile in **TFD Offline 0.7.3** with Steam build **27471502** (revision **786341**). Install the game and TFD Offline separately. The menu uses the Python runtime bundled with TFD Offline.
 
-1. Close the game, launcher and older menus. Use **Extract All** to unpack the entire player ZIP into a fresh folder outside the game and server. Keep all 16 Python files beside `TFD Mod Menu.exe`.
+1. Close the game, launcher and older menus. Use **Extract All** to unpack the entire player ZIP into a fresh folder outside the game and server. Keep all 15 Python files beside `TFD Mod Menu.exe`.
 2. Open `TFD Mod Menu.exe`. The app is unsigned. Keep Windows protection enabled and stop if it flags the file.
 3. Check the detected path. If needed, choose **Browse** and select the TFD Offline folder containing `app`, `backend` and `runtime`. Wait for **Solo save ready**.
 4. Select **Save editor → Backups → Back up now → Create backup**. Verify that the new entry appears before editing.
@@ -45,6 +44,6 @@ The build library was reviewed on 20 December 2026. Open **Creator & guide** to 
 
 ## Recovery and help
 
-Close the game and open **Save editor → Backups** to restore a snapshot. Restoring rolls back the **entire solo profile**, including any progress since that backup. Gauntlet checkpoints are stored separately.
+Close the game and open **Save editor → Backups** to restore a snapshot. Restoring rolls back the **entire solo profile**, including any progress since that backup.
 
 Open **Guide** in the menu or read `START HERE.txt` and `Guide/Quick Start.pdf` in the ZIP. See `Guide/Build Credits.txt` for the original build authors and links. The public edition has no update checker. Use the latest release link above to check for updates.
