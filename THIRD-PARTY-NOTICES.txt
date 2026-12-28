@@ -1,0 +1,27 @@
+TFD MOD MENU   /   PUBLIC 8.1.1
+Credits and third-party notices
+
+TFD Mod Menu is an independent, unofficial companion to TFD Offline. It is
+not affiliated with or endorsed by Nexon or the TFD Offline team.
+
+The First Descendant
+Game names, character portraits, item icons, previews, game data and marks
+belong to their respective rights holders. The personal use licence for the
+menu does not grant permission to reuse or redistribute game artwork.
+https://tfd.nexon.com/
+
+TFD Offline
+The separately installed TFD Offline 0.7.3 runtime is required. Its code,
+NOTICE.md and third-party licences remain separate. Neither the game nor the
+offline server, Python runtime or .NET Framework is included in this archive.
+https://github.com/Auth3r/TFD-offline
+
+Community builds
+See Guide\Build Credits.txt and the linked sources in the build library.
+Credit for the referenced builds remains with the original creators.
+
+Build tools
+The menu helpers were compiled using Cython 3.3.2 for 64-bit CPython 3.14.
+The compiler and build tools are not included.
+https://cython.org/
+https://www.python.org/

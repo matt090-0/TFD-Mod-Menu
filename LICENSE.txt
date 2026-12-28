@@ -1,0 +1,56 @@
+TFD MOD MENU   /   PUBLIC 8.1.1
+Personal use licence
+
+Copyright (c) 2026 matt090-0. All rights reserved in the original menu code
+and original documentation, except for the permissions given below.
+
+1. Free personal use
+
+You may install and run this release free of charge on your own Windows PCs
+for personal, non-commercial offline play. You may keep personal backup copies.
+Keep this licence and the credits with your copies. Your saves are yours.
+You can share your own gameplay screenshots, videos, build plans and guides.
+
+2. Share the official link
+
+Please direct other players to the official download page.
+https://github.com/matt090-0/TFD-Mod-Menu/releases/latest
+
+Without prior written permission from matt090-0, you may not upload, mirror,
+send or redistribute the menu or any part of its original code. This includes
+unchanged ZIPs, extracted files, repacks, bundles and modified versions.
+You may not sell, rent, sublicense or charge for access to the menu. Do not
+publish extracted source, reuse the original code in another product, remove
+ownership notices or pass the work off as your own.
+
+3. Scope and exceptions
+
+This licence covers only the original work that matt090-0 has the right to
+license in this release. It grants no rights in The First Descendant, TFD
+Offline, third-party art, trademarks, community builds or other contributors'
+work. Their own terms and credits still apply. See THIRD-PARTY-NOTICES.txt
+and Guide\Build Credits.txt.
+
+Nothing here restricts activities that applicable law permits despite these
+terms, including any protected rights to make a backup, study the program,
+test it or achieve interoperability. These terms do not change rights already
+granted for earlier releases.
+
+4. Use and responsibility
+
+Use this menu only with a compatible offline installation. Back up your save
+before making changes. The menu is provided as is, without any promise of
+uninterrupted use, compatibility or recovery of lost data. To the extent
+permitted by law, matt090-0 disclaims warranties and liability for loss
+resulting from use of this release. This does not exclude liability for
+fraud, death or personal injury caused by negligence, or any responsibility
+that cannot lawfully be limited.
+
+If you do not agree, choose Exit and do not use this release. You may stop
+using it at any time. The permission to use this release ends if you breach
+these terms and do not correct the breach within 14 days of written notice.
+After termination, stop using it and remove copies under your control except
+where applicable law permits you to keep them.
+
+For permission or support, contact matt090-0 through the project page.
+https://github.com/matt090-0/TFD-Mod-Menu

@@ -8,7 +8,13 @@ Under **Assets**, choose the ZIP whose name starts with `TFD-Mod-Menu-Public-`. 
 
 **[Join the TFD Mod Menu Discord](https://discord.gg/4FbtSqK6Hh)** for installation help, build ideas, bug reports and release news.
 
-## Inside v8.0.7
+## Public 8.1.1
+
+The 15 helpers are now compiled Windows modules. The menu checks them before connecting to TFD Offline. No separate Python installation, build tools or online activation are needed.
+
+**Free for personal use.** Copyright © 2026 matt090-0 in the original menu code and documentation. Use **Guide → Licence → Copy official link** to share the project. No reuploads, repacks or resale. Read the [personal use licence](LICENSE.txt) and [third-party notices](THIRD-PARTY-NOTICES.txt).
+
+## Inside the menu
 
 - **Live cosmetics** — Browse 3,265 customizations, including 150 emotes and past Battle Pass items. In **F8 → Items → Cosmetics**, filter by wearer or pass, then select **Give live**. Review one item or every missing match across all pages before choosing **Back up and give**. Equip items in game. Pass progress stays unchanged.
 - **Five-tab F8 overlay** — Click Wallet, Progress, Weapons, Items or Tools. Press **Q** or **E** to cycle through the tabs. The Full edition includes the Ion logo, 37 Descendant portraits and artwork for gear, modules, supplies and cosmetics. Use **Scale** to resize the menu or **Ctrl + 0** to reset it.
@@ -31,10 +37,10 @@ The build library was reviewed on 20 December 2026. Open **Creator & guide** to 
 
 ## Install or upgrade
 
-**v8.0.7 Full edition** requires Windows x64, .NET Framework 4.8 and a working default solo profile in **TFD Offline 0.7.3** with Steam build **27471502** (revision **786341**). Install the game and TFD Offline separately. The menu uses the Python runtime bundled with TFD Offline.
+**v8.1.1 Full edition** requires Windows x64, .NET Framework 4.8 and a working default solo profile in **TFD Offline 0.7.3** with Steam build **27471502** (revision **786341**). Install the game and TFD Offline separately. The menu uses the Python runtime bundled with TFD Offline.
 
-1. Close the game, launcher and older menus. Use **Extract All** to unpack the entire player ZIP into a fresh folder outside the game and server. Keep all 15 Python files beside `TFD Mod Menu.exe`.
-2. Open `TFD Mod Menu.exe`. The app is unsigned. Keep Windows protection enabled and stop if it flags the file.
+1. Close the game, launcher and older menus. Use **Extract All** to unpack the entire player ZIP into a fresh folder outside the game and server. Keep all 15 .pyd files beside `TFD Mod Menu.exe`.
+2. Open `TFD Mod Menu.exe`. The app is unsigned. Keep Windows protection enabled and stop if it flags the file. Read the first-run licence. Choose **I agree** to continue or **Exit** to close.
 3. Check the detected path. If needed, choose **Browse** and select the TFD Offline folder containing `app`, `backend` and `runtime`. Wait for **Solo save ready**.
 4. Select **Save editor → Backups → Back up now → Create backup**. Verify that the new entry appears before editing.
 5. Choose **Return to menu → Play with mods**. Enter your solo world and press **F8**. Look for **In solo world**. Press **Esc** to hide the menu.
